@@ -1,0 +1,266 @@
+:root {
+    --blanco: #FFFFFF;
+    --oscuro: #000000;
+    --primario: #ffc107;
+    --secundario: #0097a7;
+    --gris: #757575;
+
+}
+/* GLOBAL */
+html {
+        font-size: 62.5%;
+        box-sizing: border-box;  /* para que el padding y border no afecten el width y height de los elementos */
+        scroll-snap-type: y mandatory;
+}       
+
+/* scroll snap */
+.Navegacion-principal,
+.Servicio,
+.formulario {
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+}
+
+
+ *, *:before, *:after { /* para que todos los elementos hereden el box-sizing */
+ box-sizing: inherit; /* para que el padding y border no afecten el width y height de los elementos */
+}
+
+
+body{
+    font-size: 16px; /* 1rem = 10px */
+    font-family: 'Krub', sans-serif;
+    background-image: linear-gradient(to top, var(--grisClaro) 0%, var(--blanco) 100% )
+}    
+
+
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    margin-top: 2rem;
+    font-style: italic;
+}
+
+.titulo span{
+    font-size: 2rem;
+}
+
+
+.boton {
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1rem 3rem;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 2rem;
+    border-radius: 5px;
+    font-size: 2rem;
+}
+/*boton enviar a la derecha*/
+
+.boton-enviar {
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1rem 3rem;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 2rem;
+    border-radius: 5px;
+    font-size: 2rem;
+    border: none;
+}   
+.boton-enviar:hover {
+    
+    background-color: var(--primario);
+    color: var(--oscuro);
+    cursor: pointer;
+}
+
+   
+
+/* TIPOGRAFIA */
+h1, h2, h3 {
+    text-align: center;
+   
+}
+
+.footer {
+  text-align: center;
+}
+/* IMAGEN */
+.hero {
+    background-image: url('../images/hero.jpg');
+    background-size: cover;
+    background-position: center; 
+    color: var(--blanco);
+    text-align: center;
+    position: relative;
+}
+
+.contenido-hero {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem 2rem;    
+}
+/* MENU NAVEGACION  */
+.Navegacion-principal {
+    background-color: var(--secundario);
+    display: flex;
+    flex-direction: column;
+}
+
+.Navegacion-principal a {
+    display: block;
+    text-align: center; 
+    color: var(--blanco);
+    text-decoration:solid;
+    transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 1rem;
+    text-transform: uppercase;
+}
+.Navegacion-principal a:hover {
+    background-color: var(--primario);
+    color: var(--oscuro);
+
+    
+}
+
+.Mis-Servicios   {
+    border: 1px solid var(--gris);
+    padding: 2rem;
+    margin: 2rem;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 2px -10px 30px 0px rgba(92,89,89,0.39);
+    -moz-box-shadow: 2px -10px 30px 0px rgba(92,89,89,0.39);
+    -webkit-box-shadow: 2px -10px 30px 0px rgba(92,89,89,0.39);
+    background-color: var(--blanco);
+    
+}
+
+/*ICONOS SERVICIOS */
+.Servicio .icono {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 2rem auto;
+    background-color: var(--primario);
+    border-radius: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.Servicio h3 {
+    color: var(--secundario);
+    font-weight: bold;
+}   
+ 
+.SERVICIO p {
+    font-size: 1.6rem;
+    color: var(--gris);
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* FORMULARIO CONTACTO*/
+
+
+.formulario fieldset {
+  border: none;
+}    
+       
+
+ .formulario {   
+    width:min(60rem,100%);/* para que no se pase de 600px pero que ocupe el 100% si es menor */
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;   
+    border-radius: 20px;
+    padding: 1.5%;
+    background-color: var(--gris);
+}
+
+.formulario legend {
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 1rem;
+    color: var(--primario);
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+
+/*CONTENEDOR DE CAMPOS*/
+
+.campo {
+    margin-bottom: 2rem;
+    
+}
+
+.campo label {
+    color: var(--blanco);
+    font-weight: bold;
+    margin-bottom: .5rem;
+    display: block;
+}
+
+.text  {
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: .5rem;
+}
+
+.campo textarea {
+    width: 100%;
+    height: 15rem;
+    border: none;
+    padding: 1.5rem;
+    border-radius: .5rem;
+
+}
+
+/* RESPONSIVE */
+@media (min-width: 450px) {
+    .Navegacion-principal {
+        flex-direction: row;
+        justify-content:space-evenly;  
+    }
+}
+
+@media (min-width: 450px) {
+    .Mis-Servicios {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        height: 500px; 
+        column-gap: 1rem;
+    }
+}   
+
+@media (min-width: 450px) {
+    .CONTENEDOR-CAMPOS {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: auto auto 20rem;
+        column-gap: 1rem;
+  }
+
+      .campo:nth-child(3),
+      .campo:nth-child(4) {
+        grid-column: 1 / 3;
+    }
+}
+
+
+   
